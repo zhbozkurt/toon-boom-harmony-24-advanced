@@ -75,3 +75,4 @@ Yes, the command-line renderer ships with Harmony 24 Advanced and accepts the sa
 Toon Boom Harmony and Toon Boom Animation are trademarks of Toon Boom Animation Inc. This page describes version 24 Advanced for Windows workstations. Feature availability and file compatibility depend on the licence tier and the release installed.
 
 <!-- m:2b4a691f82 -->
+
